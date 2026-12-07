@@ -143,7 +143,7 @@ skillconnect/
 
 | Member | Responsibility |
 |---|---|
-|Anusthan Yadav (0103CS231076) | Frontend |
-|Masum Thakre (0103CS231232) | Course service |
-|Kunal Parashar (0808CL231081) | Enrollment and auth services |
-|Krishankant Silawat (0103CS231209)  | Integration, testing, documentation |
+| | Frontend |
+| | Course service |
+| | Enrollment and auth services |
+| | Integration, testing, documentation |
